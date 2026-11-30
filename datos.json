@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "ultimaGeneracion": "2026-11-30T04:32:37.622768+01:00",
+  "ultimaGeneracion": "2026-11-30T16:44:42.415427+01:00",
   "fechaDataset": "2026-11-30",
   "numeroEstaciones": 143,
   "estaciones": [
@@ -676,7 +676,7 @@
       "combustibles": {
         "18": {
           "tipo": "GNC",
-          "precio": 2.05,
+          "precio": 2.0,
           "fechaActualizacion": "2026-11-30"
         }
       }
@@ -865,7 +865,7 @@
       "combustibles": {
         "18": {
           "tipo": "GNC",
-          "precio": 1.299,
+          "precio": 1.279,
           "fechaActualizacion": "2026-11-30"
         }
       }
@@ -1180,7 +1180,7 @@
       "combustibles": {
         "18": {
           "tipo": "GNC",
-          "precio": 1.974,
+          "precio": 1.949,
           "fechaActualizacion": "2026-11-30"
         }
       }
@@ -1390,7 +1390,7 @@
       "combustibles": {
         "18": {
           "tipo": "GNC",
-          "precio": 1.994,
+          "precio": 1.969,
           "fechaActualizacion": "2026-11-30"
         }
       }
